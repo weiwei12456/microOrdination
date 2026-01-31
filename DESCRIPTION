@@ -1,0 +1,38 @@
+Package: microOrdination
+Type: Package
+Title: Comprehensive Dimensionality Reduction Analysis for Microbiome Data
+Version: 1.0.0
+Date: 2026-01-29
+Authors@R: c(
+    person("Microbiome", "Analyst", email = "analyst@example.com", role = c("aut", "cre"))
+    )
+Description: Provides a comprehensive suite of dimensionality reduction methods for 
+    microbiome data analysis, including PCA, PCoA, NMDS, t-SNE, UMAP, CA, DCA, CCA, 
+    RDA, db-RDA, and more. Includes visualization and statistical testing capabilities.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 3.6.0)
+Imports:
+    vegan (>= 2.5-0),
+    ggplot2 (>= 3.3.0),
+    ape (>= 5.0),
+    ade4 (>= 1.7-0),
+    MASS (>= 7.3-0),
+    stats,
+    utils,
+    grDevices,
+    RColorBrewer,
+    gridExtra,
+    scales
+Suggests:
+    Rtsne,
+    umap,
+    ca,
+    FactoMineR,
+    knitr,
+    rmarkdown,
+    testthat
+RoxygenNote: 7.2.0
+VignetteBuilder: knitr
